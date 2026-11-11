@@ -41,6 +41,7 @@
     "@keyv/sqlite": "^3.6.6",
     "@renovatebot/pep440": "^2.1.20",
     "@smithy/node-http-handler": "^2.1.8",
+    "@sylvatic/gazette": "^0.1.0",
     "@types/sanitize-html": "^2.13.0",
     "argparse": "^1.0.10",
     "aws-sdk": "^2.908.0",
