@@ -1,7 +1,7 @@
 {
   "private": true,
   "dependencies": {
-    "auspice": "^3.2.0",
+    "auspice": "github:nextstrain/auspice#d28c795682102a93ba0b6d218fea519b959f901b",
     "iso-639-1": "^2.1.15"
   }
 }
