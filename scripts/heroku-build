@@ -36,6 +36,19 @@ echo "---> Ensuring build dirs exist"
 mkdir -vp build/{app,cache,env}
 
 echo
+echo "---> Writing build config vars to build/env/"
+# Files in the env dir are how Heroku passes config vars to buildpacks; the
+# Node.js buildpack exports them into the build environment.  Keep these in
+# sync with the "env" block in app.json (used for review apps).
+#
+# GAZETTE_CHROME_NO_SANDBOX: gazette renders static figure fallbacks with
+# Puppeteer's Chrome, whose sandbox can't start inside the build container
+# (Docker's default seccomp profile blocks the user namespaces it needs).  The
+# only documents rendered are our own blog posts, so running without the
+# sandbox is acceptable.
+echo 1 > build/env/GAZETTE_CHROME_NO_SANDBOX
+
+echo
 echo "---> Copying source to build/app/"
 # Don't use `git archive` because it excludes uncommitted (but unignored) files
 # in the working tree.  Pass thru tar so that it handles directory creation for

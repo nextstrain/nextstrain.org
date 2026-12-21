@@ -2,5 +2,11 @@
   "buildpacks": [
     { "url": "https://github.com/jontewks/puppeteer-heroku-buildpack" },
     { "url": "heroku/nodejs" }
-  ]
+  ],
+  "env": {
+    "GAZETTE_CHROME_NO_SANDBOX": {
+      "description": "Run gazette's Puppeteer Chrome without its sandbox during the blog build (Heroku's build containers can't start it). Only our own blog posts are rendered. Keep in sync with scripts/heroku-build.",
+      "value": "1"
+    }
+  }
 }

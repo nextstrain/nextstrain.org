@@ -59,6 +59,10 @@ jobs:
           node-version-file: 'package.json'
       - run: npm ci
       - run: npm run type-check:ci
+        env:
+          # The build renders gazette figures with Puppeteer's Chrome, whose
+          # sandbox Ubuntu 24.04 blocks. Matches scripts/heroku-build & app.json.
+          GAZETTE_CHROME_NO_SANDBOX: 1
 
   check-dependencies:
     runs-on: ubuntu-latest
