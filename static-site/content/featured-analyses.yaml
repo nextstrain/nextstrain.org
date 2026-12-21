@@ -27,6 +27,11 @@
   img: ncov_freq.png
   url: /ncov/open/global/6m
 
+- name: MERS
+  description: MERS-CoV evolution and camel-to-human spillover
+  img: mers_map.jpg
+  url: /mers
+
 - name: Mpox in the DRC
   description: INRB analysis of ongoing mpox clade I outbreak in the DRC
   img: mpox_drc.jpg
@@ -141,13 +146,3 @@
   description: Rabies virus evolution and spread
   img: rabies_tree.png
   url: /rabies
-
-- name: Yellow Fever
-  description: Yellow fever virus evolution and spread
-  img: yellow_fever_tree.png
-  url: /yellow-fever
-
-- name: HMPV
-  description: Human metapneumovirus evolution and spread
-  img: hmpv_tree.png
-  url: /hmpv
