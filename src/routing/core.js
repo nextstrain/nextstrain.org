@@ -25,8 +25,7 @@ const coreBuildPaths = [
    * The data here is a superset of the pathogen keys in `manifest_core.json`
    * and we could (should) reduce the duplication.
    *
-   * As of 2024-12 this list includes 2 paths not in the manifest: 'monkeypox',
-   * and 'mers'
+   * As of 2026-12 this list includes 1 path not in the manifest: 'monkeypox'
    */
   "/avian-flu",
   "/chikv",

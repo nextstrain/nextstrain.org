@@ -161,3 +161,7 @@ coreTiles:
     img: hantavirus.png
     filters:
       - hantavirus
+  - name: MERS
+    img: mers_map.jpg
+    filters:
+      - mers
