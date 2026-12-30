@@ -54,14 +54,14 @@ Colours represent inferred State, with opacity used to encode our confidence in 
 
 ## Increased mutation accumulation in post-pandemic H3N2 HA
 
+Branch lengths by mutation reflect the cumulative mutations on the phylogenetic path from the most recent common ancestor of all nodes in the tree to each tip.
+This implementation allows us to plot cumulative mutations per tip by time with the scatterplot view, to visualize the mutation rate per year.
 
-A 12-year analysis of seasonal-flu A/H3N2's HA segment shows interesting pre- and post-pandemic dynamics in the overall evolution of the HA1 gene subunit (329 amino acids long). 
-Filtering the samples to :trigger[pre-2020]{target=fig:seasonal-flu-12y update='{"dateMin":null, "dateMax":"2020-01-01", "showRegression": true}'}
-shows an accumulation of 2.08 amino acid changes per year, whereas
-:trigger[2020 onwards]{target=fig:seasonal-flu-12y update='{"dateMin":2020-01-01, "dateMax":null, "showRegression": true}'}
-shows an faster accumulation of 3.27 changes per year. 
-
-(:trigger[Reset figure]{target=fig:seasonal-flu-12y update='{"dateMin":null, "dateMax":null, "showRegression": false}'}.)
+For example, we can plot seasonal influenza H3N2's HA1 mutations per year over 12 years.
+This view reveals that H3N2 accumulates 2.96 HA1 mutations per year on average.
+When we filter the tips to those collected :trigger[pre-2020]{target=fig:seasonal-flu-12y update='{"dateMin":null, "dateMax":"2020-01-01", "showRegression": true}'}, we find a slower rate of 2.08 HA1 mutations per year.
+In contrast, when we filter tips to those collected :trigger[after 2020]{target=fig:seasonal-flu-12y update='{"dateMin":2020-01-01, "dateMax":null, "showRegression": true}'}, we find a faster rate of 3.27 changes per year.
+(:trigger[Reset figure]{target=fig:seasonal-flu-12y update='{"dateMin":null, "dateMax":null, "showRegression": true}'}.)
 
 
 :::figure{#fig:seasonal-flu-12y max-width=70vw}
@@ -73,11 +73,11 @@ data:
   main: https://nextstrain.org/seasonal-flu/h3n2/ha/12y@2026-11-16
 opts:
   panels: ["tree"]
-  query: '?l=scatter&scatterY=mutationCount:HA1&c=clade_membership&branchLabel=none'
+  query: '?l=scatter&scatterY=mutationCount:HA1&c=clade_membership&branchLabel=none&regression=show'
   heightMultiplier: 0.8
 ```
 Nextstrain's [12y H3N2/HA phylogeny as of 2026-11-16](https://nextstrain.org/seasonal-flu/h3n2/ha/12y@2026-11-16).
-Scatterplot shows inferred sampling time against accumulated count of HA1 mutations.
+Scatterplot shows the accumulated count of HA1 mutations by collection date.
 Colour represents clade and the legend can be toggled via the arrow in the top left.
 :::
 
